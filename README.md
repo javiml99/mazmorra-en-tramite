@@ -1,2 +1,79 @@
-# mazmorra-en-tramite
-RPG de humor fantástico para navegador, con combates por turnos y retos de palabras, plataformas y supervivencia.
+# Mazmorra en trámite
+
+[Juega a Mazmorra en trámite en el navegador](https://javiml99.github.io/mazmorra-en-tramite/)
+
+Abre **MazmorraEnTramite.html** en un navegador moderno. El acceso carga el juego desde esta carpeta, con todos los scripts e ilustraciones incluidos. Para alojarlo en un sitio estático, sirve ambos archivos HTML y **aventura/** manteniendo su estructura.
+
+## Expediciones
+
+Te falta la firma de la Archivera Mayor. Para obtenerla, recorre 21 salas entre las Ventanillas de Acceso, la Oficina de Reclamaciones y el Archivo de Firmas. Puedes elegir entre seis clases, escoger su retrato y darle un nombre para las crónicas de tus partidas.
+
+**Diaria** ofrece la misma ruta a todos los jugadores hasta las 00:00 UTC. **Aleatoria** genera una ruta distinta cada vez que empiezas, con su propio guardado. Puedes alternar entre ambas y consultar sus resultados en **Crónicas**.
+
+**Cómo jugar** incluye un turno de práctica. El **Bestiario** recoge los patrones de ataque del personal de la mazmorra.
+
+## Retos opcionales
+
+Cada expedición ofrece seis retos, dos de cada tipo. Su orden y sus variantes dependen de la ruta. La dificultad y el coste de fallar aumentan conforme avanzas. Puedes elegir entre jugar por el premio grande o seguir con una mejora pequeña y segura.
+
+- **Palabras.** Adivina la palabra de cinco, seis o siete letras con la pista y el color de las casillas. Más adelante tendrás menos intentos.
+- **Plataformas.** Reúne los sellos y cruza la salida. Los recorridos combinan ascensores, andamios móviles, cornisas que ceden y prensas que avisan antes de caer. Muévete con **A** y **D**, salta con **W** o espacio y baja de las cornisas con **S**.
+- **Supervivencia.** Aguanta **20 segundos** frente a distintas oleadas. Muévete con **WASD**, las flechas o los botones en pantalla. El sello ataca automáticamente y se recarga más deprisa en movimiento. Más adelante aparecen derrames de tinta y tienes menos resistencia.
+
+El navegador guarda el combate, los intentos de palabras, los sellos de plataformas y el tiempo y los impactos de supervivencia. Los guardados se asocian a la ubicación del juego en el navegador.
+
+Basado en el proyecto original de Francisco Javier Muiños López.
+
+## Ilustraciones
+
+La portada y las seis láminas se generaron con la herramienta integrada de ImageGen. El juego usa los recortes WebP guardados en `aventura/arte/`.
+
+<details>
+<summary>Portada · portada.webp</summary>
+
+Use case: stylized-concept. Original comic fantasy adventure game 'Mazmorra en trámite'. A medieval municipal dungeon run as an absurdly literal public office. Whimsical hand-inked and gouache illustrated books, lively scratchy contours, block color, matte paper grain and deliberately wonky architecture. Comic facial expressions, varied adult silhouettes, bent hats, eccentric noses, characters take their ridiculous jobs deeply seriously. Warm cream, teal and moss, faded vermilion, squash orange, antique brass, charcoal ink. Cozy atmospheric overcast daylight on paper. No text, titles, logos, watermark or interface. Entirely original characters and settings. Asset type: panoramic 2:1 illustrated title backdrop. LEFT 38% mostly uncluttered pale cream plaster with subtly penned diagrams and stray paper corners for HTML title copy. RIGHT: the interior of a teal stone dungeon turned town hall, with bent signs displaying symbolic seals only, an absurd multi-story queue of tiny fantasy creatures, an impatient elderly raven with spectacles perched on a brass bell, leaning stacks of official forms, and three expressive original foreground adult municipal heroes. Foreground huge confident demolition woman with oversized battered orange rubber stamp hammer; dry solemn mustachioed armor inspector in aqua municipal plate holding a clipboard; nimble curly-haired locksmith in oversized teal coat untangling a ring of keys. Full faces big and readable. Bright afternoon warmth, pronounced wonky ink and watercolor editorial line, satirical cover for a fantasy comedy RPG.
+
+</details>
+
+<details>
+<summary>Personajes femeninos · mujer-0.webp a mujer-5.webp</summary>
+
+Use case: stylized-concept. Original comic fantasy adventure game 'Mazmorra en trámite'. A medieval municipal dungeon run as an absurdly literal public office. Whimsical hand-inked and gouache illustrated books, lively scratchy contours, block color, matte paper grain and deliberately wonky architecture. Comic facial expressions, varied adult silhouettes, bent hats, eccentric noses, characters take their ridiculous jobs deeply seriously. Warm cream, teal and moss, faded vermilion, squash orange, antique brass, charcoal ink. Cozy atmospheric overcast daylight on paper. No text, titles, logos, watermark or interface. Entirely original characters and settings. Asset type: RPG portrait sheet. Strict square canvas, exactly THREE equal columns and TWO equal rows. Six independent 2:3 character tiles, hard grid boundaries at each third and at half height, zero gutters or borders. Frame head down to hips. Comfortable forehead clearance. Center large face and body in each frame. Different imaginative workshop or municipal hall backgrounds by tile, with strong graphic contour and eye contact. Six DISTINCT adult women in row-major order. Top left big broad brown-skinned DEMOLITION WORKER with dark straight hair, paprika apron, rolled work shirt and oversized rubber stamp hammer. Top middle serious older redhead ARMOR INSPECTOR with angular teal plate armor, ribbon and clipboard. Top right quick tan LOCKSMITH with black curls, patched plum coat and crooked ring of keys. Bottom left tall dark-skinned TAX WITCH with snow-white braided hair, pointy teal hood and paper slips magically orbiting. Bottom middle stout olive-skinned APOTHECARY with green apron, short black wavy hair, pince-nez and fizzing medicine vials. Bottom right tall East Asian TOWN CRIER with red broad hat, swishing brick-red cape, rolled announcement and oversized bell held low. Irreverent municipal work clothes, distinguished adult faces, dramatic exaggerated distinct poses, not glamorous.
+
+</details>
+
+<details>
+<summary>Personajes masculinos · hombre-0.webp a hombre-5.webp</summary>
+
+Use case: stylized-concept. Original comic fantasy adventure game 'Mazmorra en trámite'. A medieval municipal dungeon run as an absurdly literal public office. Whimsical hand-inked and gouache illustrated books, lively scratchy contours, block color, matte paper grain and deliberately wonky architecture. Comic facial expressions, varied adult silhouettes, bent hats, eccentric noses, characters take their ridiculous jobs deeply seriously. Warm cream, teal and moss, faded vermilion, squash orange, antique brass, charcoal ink. Cozy atmospheric overcast daylight on paper. No text, titles, logos, watermark or interface. Entirely original characters and settings. Asset type: RPG portrait sheet. Strict square canvas, exactly THREE equal columns and TWO equal rows. Six independent 2:3 character tiles, hard grid boundaries at each third and at half height, zero gutters or borders. Frame head down to hips. Comfortable forehead clearance. Center large face and body in each frame. Different imaginative workshop or municipal hall backgrounds by tile, with strong graphic contour and eye contact. Six DISTINCT adult men in row-major order. Top left big muscular middle-aged brown-skinned DEMOLITION WORKER with long black hair, carefully groomed black beard, paprika tool apron and oversized rubber stamp hammer. Top middle serious older dark-skinned ARMOR INSPECTOR with short gray hair, officious mustache, angular teal plate armor and an excessive clipboard. Top right quick tan LOCKSMITH with black messy curls, crooked little mustache, plum patched coat and ring of keys. Bottom left slender pale TAX WITCH with long gray hair, angular features, pointed oversized filthy teal wizard hood and paper slips magically orbiting. Bottom middle stout older East Asian APOTHECARY with green apron, salt-and-pepper hair, bifocals and fizzing amber medicine vials. Bottom right tall dark-skinned TOWN CRIER with goatee, enormous red hat, swishing brick-red cape, rolled announcement and oversized bell. Irreverent municipal work clothes, distinctive adult caricature faces.
+
+</details>
+
+<details>
+<summary>Rivales · enemigo-0.webp a enemigo-11.webp</summary>
+
+Use case: stylized-concept. Original comic fantasy adventure game 'Mazmorra en trámite'. A medieval municipal dungeon run as an absurdly literal public office. Whimsical hand-inked and gouache illustrated books, lively scratchy contours, block color, matte paper grain and deliberately wonky architecture. Comic facial expressions, varied adult silhouettes, bent hats, eccentric noses, characters take their ridiculous jobs deeply seriously. Warm cream, teal and moss, faded vermilion, squash orange, antique brass, charcoal ink. Cozy atmospheric overcast daylight on paper. No text, titles, logos, watermark or interface. Entirely original characters and settings. Asset type: visual bestiary sheet. Exact FOUR columns by THREE rows on a wide 4:3 canvas, twelve independent evenly cut squares edge-to-edge. Adult or fantasy creature caricatures with large faces centered high, spectacularly funny armor, each distinctive. FIRST ROW, left to right: gruff mature female usher wielding elaborate queue rope in green sash; friendly enormous bald portly troll gatekeeper covered in key rings; short anthropomorphic orange salamander burning duplicate paperwork with a furious facial expression; tiny furious human supervisor atop a tall wooden service desk waving a giant red stamp mace. SECOND ROW: angular translucent blue ghost building inspector with monocle and measuring tape; anthropomorphic luna moth with an official yellow vest and slip of paper stuck to antennae; anxious purple-cloaked messenger with winged sneakers and scroll tubes; imperious dark-skinned director wearing ridiculous black-and-gold bureaucratic cape holding a gigantic quill. THIRD ROW: short, barrel-shaped brass clockwork shelf attendant holding a feather duster; elderly white-haired bespectacled annex oracle hovering over crystal ball and curling papers; angry topiary golem formed of green leaves and paper scraps with pruning scissors; elderly woman chief archivist with large expressive eyebrows, tall green collar, chain of office, bent ruler and tiny peevish crow. Distinct backgrounds and color regions, 12 total, every tile unique.
+
+</details>
+
+<details>
+<summary>Salas y pausas · sala-0.webp a sala-11.webp</summary>
+
+Use case: stylized-concept. Original comic fantasy adventure game 'Mazmorra en trámite'. A medieval municipal dungeon run as an absurdly literal public office. Whimsical hand-inked and gouache illustrated books, lively scratchy contours, block color, matte paper grain and deliberately wonky architecture. Comic facial expressions, varied adult silhouettes, bent hats, eccentric noses, characters take their ridiculous jobs deeply seriously. Warm cream, teal and moss, faded vermilion, squash orange, antique brass, charcoal ink. Cozy atmospheric overcast daylight on paper. No text, titles, logos, watermark or interface. Entirely original characters and settings. Asset type: comic fantasy dungeon room sheet, exactly four columns by three rows even grid on a wide 2:1 canvas, 12 equally sized independent wide interior illustration tiles, strict equal cuts, no gutters. FIRST ROW: public scriptorium water fountain leaking green ink with quills and decorative paper; blacksmith's workshop where stacks of official rubber stamps are forged, stone platforms and hinged gears; municipal tonic storeroom with widely varying bottles and stacks of clean mugs; underground staff break room with plain battered kettle next to tea and an armchair. SECOND ROW: high comic bureaucratic hall with terribly wonky balconies of spectators' benches; lost property shelving with umbrellas, wooden ledges, piles of tin keys and umbrellas; infested fumigation room filled with tiny beetles shaped like stamps among lots of orange and olive confiscated folders; absurd works canteen with chalkboard symbols and apple peel but no lettering. THIRD ROW: botanical record garden with hedges in the shape of paper curls, dangling platforms and teal stone; oaths desk with wax seals and trestle table, raven perched on corner; an overflowing archive of half-folded paper drakes and stamp beetles beginning to escape an overturned box; municipal final tea alcove set amid antique inkwells and the head archivist's office entrance. All twelve coherent visual style, recognizable room design, no modern equipment.
+
+</details>
+
+<details>
+<summary>Objetos y tónicos · reliquia-0.webp a reliquia-17.webp</summary>
+
+Use case: stylized-concept. Original comic fantasy adventure game 'Mazmorra en trámite'. A medieval municipal dungeon run as an absurdly literal public office. Whimsical hand-inked and gouache illustrated books, lively scratchy contours, block color, matte paper grain and deliberately wonky architecture. Comic facial expressions, varied adult silhouettes, bent hats, eccentric noses, characters take their ridiculous jobs deeply seriously. Warm cream, teal and moss, faded vermilion, squash orange, antique brass, charcoal ink. Cozy atmospheric overcast daylight on paper. No text, titles, logos, watermark or interface. Entirely original characters and settings. Asset type: game inventory icons. Exact six columns and three rows on 2:1 wide canvas, 18 even square cells on warm light cream watercolor-paper background, zero gutters, frames or interface. Each independent funny object centered with generous breathing space, clear hand-drawn silhouette. Row one: red letter opener, blue work gauntlets shaped like pincers, comically long stamped ruler, battered circular cast-iron filing-cabinet lid shield, leather work apron with brass plates, green official's half-mask with ridiculous eyebrows. Row two: red wax seal in shape of heart, chunky tan toolbox belt, parchment certificate tied with a green ribbon, chubby floral embossing stamp, orange amber syrup vial, brass front-desk bell. Row three: flamboyant feather pen, green ink pot, lavender smelling salts in plump bottle, two small turquoise glass bottles, one tall purple tonic bottle in a basket, amber herbal emergency draught. The icons should feel like illustrations in a comic's inventory shelf.
+
+</details>
+
+<details>
+<summary>Figuras de supervivencia · arena-0.webp a arena-3.webp</summary>
+
+Use case: stylized-concept. Original comic fantasy adventure game 'Mazmorra en trámite'. A medieval municipal dungeon run as an absurdly literal public office. Whimsical hand-inked and gouache illustrated books, lively scratchy contours, block color, matte paper grain and deliberately wonky architecture. Comic facial expressions, varied adult silhouettes, bent hats, eccentric noses, characters take their ridiculous jobs deeply seriously. Warm cream, teal and moss, faded vermilion, squash orange, antique brass, charcoal ink. Cozy atmospheric overcast daylight on paper. No text, titles, logos, watermark or interface. Entirely original characters and settings. Asset type: top-down mini-game sprite sheet with TRANSPARENT background, exactly 2 columns and 2 rows, square edge-to-edge grid. Each of four separate character sprites has generous transparent margins and is centered in its square, isolated, never crosses cell boundaries. High contrast chibi ink shapes, simple readable silhouettes from a slightly overhead angle, no terrain, drops, shadows outside the silhouettes, labels or text. Top left: brave smiling teal-hatted municipal inspector carrying a closely held warm cream clipboard, blue-green silhouette and large cream hat to be highly visible. Top right: small terracotta red rubber-stamp beetle with black frowning eyes and four chitin legs. Bottom left: tiny quick yellow and pale cream paper dragon with folded angular wings and an annoyed beak. Bottom right: round, large bouncy moss-green mound of paper and feathers with big grumpy eyes. Cute physical comedy, consistent soft dark outline.
+
+</details>
+

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#233f35">
+  <meta name="description" content="Mazmorra en trámite. Elige una expedición diaria o aleatoria entre ventanillas, combates y minijuegos.">
+  <title>Mazmorra en trámite</title>
+  <link rel="icon" href="aventura/arte/reliquia-9.webp" type="image/webp">
+  <link rel="stylesheet" href="aventura/juego.css">
+  <script defer src="aventura/contenido.js"></script>
+  <script defer src="aventura/recorridos.js"></script>
+  <script defer src="aventura/puzles.js"></script>
+  <script defer src="aventura/supervivencia.js"></script>
+  <script defer src="aventura/motor.js"></script>
+  <script defer src="aventura/controles.js"></script>
+  <script defer src="aventura/plataformas.js"></script>
+  <script defer src="aventura/arena.js"></script>
+  <script defer src="aventura/interfaz.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="#expedicion" data-expedition-link><span class="wordmark-icon" aria-hidden="true">✦</span><span>Mazmorra <em>en trámite</em></span></a>
+      <nav aria-label="Principal">
+        <a href="#expedicion" data-expedition-link>Expedición</a>
+        <a href="#como-jugar">Cómo jugar</a>
+        <a href="#bestiario">Bestiario</a>
+        <a href="#cronicas">Crónicas</a>
+      </nav>
+      <time class="daily-date" id="daily-date"></time>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <div class="visually-hidden" id="announcement" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p class="shell">Activa JavaScript para jugar a Mazmorra en trámite.</p></noscript>
+  <footer class="footer"><div class="shell"><span>Mazmorra en trámite</span><span>Basado en el proyecto original de Francisco Javier Muiños López.</span></div></footer>
+</body>
+</html>
